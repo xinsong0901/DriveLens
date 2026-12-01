@@ -7,8 +7,9 @@ steps between model registration and verified evaluation results.
 
 | Project link | Status |
 |---|---|
-| Live Application | Pending confirmed public URL |
-| Portfolio Showcase | Maintained separately; public URL pending |
+| Live Application | [Open Live Application](http://3.82.173.171:8501/) |
+| Portfolio Showcase | [View Portfolio Showcase](https://xinsong0901.github.io/drivelens-portfolio/) |
+| Source Code | [View on GitHub](https://github.com/xinsong0901/DriveLens) |
 | Demo Video | Planned |
 
 ## Project Overview

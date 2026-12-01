@@ -1,0 +1,508 @@
+{
+  "source_title": "WorldLens: Full-Spectrum Evaluations of Driving World Models in Real World",
+  "source_type": "official_paper_figure",
+  "figure": "Figure 5",
+  "description": "Qualitative results of 4D reconstruction from generated videos",
+  "source_url": "https://arxiv.org/html/2512.10958v1#S5.F5",
+  "image_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+  "source_sha256": "2fe11f248deaf3ea6fea947efb6e38c6f3207fc183df7824789f60e73082d413",
+  "source_dimensions": [
+    2046,
+    494
+  ],
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "extraction_method": "Lossless PNG crops from official HTML figure asset; boundaries inspected visually; no rescaling or reconstruction. Coordinates are left, top, right, bottom (exclusive).",
+  "assets": {
+    "reference": {
+      "model": "Reference",
+      "column_index": 0,
+      "files": {
+        "column": {
+          "file": "reference.png",
+          "crop_box": [
+            0,
+            0,
+            279,
+            494
+          ],
+          "width": 279,
+          "height": 494,
+          "sha256": "1623a8dcc58aabf869ee6fd57b48ec971ff6161282914416ef80a5a4aa56b603",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        },
+        "generated": {
+          "file": "reference_generated.png",
+          "crop_box": [
+            0,
+            35,
+            279,
+            185
+          ],
+          "width": 279,
+          "height": 150,
+          "sha256": "99b3120d1d792a07e73acd3ccddac02155a8732e6447bc9b5f9cc0c5978c64e4",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        },
+        "novel": {
+          "file": "reference_novel.png",
+          "crop_box": [
+            0,
+            188,
+            279,
+            341
+          ],
+          "width": 279,
+          "height": 153,
+          "sha256": "886201a29f971f1f7a1384424a70b4908d74ad99c03b0433035a2401a35e5524",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        },
+        "depth": {
+          "file": "reference_depth.png",
+          "crop_box": [
+            0,
+            342,
+            279,
+            492
+          ],
+          "width": 279,
+          "height": 150,
+          "sha256": "ef5ad9a64d84a3cf2ed02a39ffdaa3895f5a424846c6394dcb72ddb742077275",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        }
+      }
+    },
+    "magicdrive": {
+      "model": "MagicDrive",
+      "column_index": 1,
+      "files": {
+        "column": {
+          "file": "magicdrive.png",
+          "crop_box": [
+            294,
+            0,
+            573,
+            494
+          ],
+          "width": 279,
+          "height": 494,
+          "sha256": "9bf5187d7a12e217375915ad0d1b3555ee5d95e924b28f2ca277dd6523364e43",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        },
+        "generated": {
+          "file": "magicdrive_generated.png",
+          "crop_box": [
+            294,
+            35,
+            573,
+            185
+          ],
+          "width": 279,
+          "height": 150,
+          "sha256": "943371ba10d201db0654e365a43a5b883ef92afbe9a95d01a42654e34e34749d",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        },
+        "novel": {
+          "file": "magicdrive_novel.png",
+          "crop_box": [
+            294,
+            188,
+            573,
+            341
+          ],
+          "width": 279,
+          "height": 153,
+          "sha256": "76fb68eb92437bd48cdd21f37f187d7ae9411f8cb61bc3758cb5f962d51bc4d0",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        },
+        "depth": {
+          "file": "magicdrive_depth.png",
+          "crop_box": [
+            294,
+            342,
+            573,
+            492
+          ],
+          "width": 279,
+          "height": 150,
+          "sha256": "ea7384c93631e4bd6cfdb34faf1bc49f32905c6a7f0a03b0a85b36979db5f4c0",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        }
+      }
+    },
+    "dreamforge": {
+      "model": "DreamForge",
+      "column_index": 2,
+      "files": {
+        "column": {
+          "file": "dreamforge.png",
+          "crop_box": [
+            589,
+            0,
+            868,
+            494
+          ],
+          "width": 279,
+          "height": 494,
+          "sha256": "c56c865e39a7564873bb12fce77c3678c98f4d61dee9618c2ff23d8caf829b64",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        },
+        "generated": {
+          "file": "dreamforge_generated.png",
+          "crop_box": [
+            589,
+            35,
+            868,
+            185
+          ],
+          "width": 279,
+          "height": 150,
+          "sha256": "57acccfd889b6c52b08e02350024308f8f9f2f28ba70b0357e83090aee316849",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        },
+        "novel": {
+          "file": "dreamforge_novel.png",
+          "crop_box": [
+            589,
+            188,
+            868,
+            341
+          ],
+          "width": 279,
+          "height": 153,
+          "sha256": "62f6e9e3777264b077b8788ec0c3eccf6c940d183741190510b4a73ac1a4180f",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        },
+        "depth": {
+          "file": "dreamforge_depth.png",
+          "crop_box": [
+            589,
+            342,
+            868,
+            492
+          ],
+          "width": 279,
+          "height": 150,
+          "sha256": "6a9bd5f382f458be6c8ca682295c7e9fca7ab66238948d14844f48035b93ffa4",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        }
+      }
+    },
+    "drivedreamer2": {
+      "model": "DriveDreamer-2",
+      "column_index": 3,
+      "files": {
+        "column": {
+          "file": "drivedreamer2.png",
+          "crop_box": [
+            883,
+            0,
+            1162,
+            494
+          ],
+          "width": 279,
+          "height": 494,
+          "sha256": "dd5b7a4c66d9e20ca1b08930a5b8697d1e2ccd8b772208ad433592964a788b3b",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        },
+        "generated": {
+          "file": "drivedreamer2_generated.png",
+          "crop_box": [
+            883,
+            35,
+            1162,
+            185
+          ],
+          "width": 279,
+          "height": 150,
+          "sha256": "7db56b12ff226e0d9efe58640cfd12c667b75862ded82033be9d3b35133fcfdf",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        },
+        "novel": {
+          "file": "drivedreamer2_novel.png",
+          "crop_box": [
+            883,
+            188,
+            1162,
+            341
+          ],
+          "width": 279,
+          "height": 153,
+          "sha256": "2d6fca58379eb0b8d153d170a10fd9fae013d14d2a6f5651da655f3b674c37b8",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        },
+        "depth": {
+          "file": "drivedreamer2_depth.png",
+          "crop_box": [
+            883,
+            342,
+            1162,
+            492
+          ],
+          "width": 279,
+          "height": 150,
+          "sha256": "0e55ee2e67eba4479f8d8770f7338fcdac07e944c3c4c6878d9a335472d809a1",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        }
+      }
+    },
+    "opendwm": {
+      "model": "OpenDWM",
+      "column_index": 4,
+      "files": {
+        "column": {
+          "file": "opendwm.png",
+          "crop_box": [
+            1178,
+            0,
+            1457,
+            494
+          ],
+          "width": 279,
+          "height": 494,
+          "sha256": "0fd6a7884043bf55b0187ba207d036acdf38120d17c07d6f0c5ea71dd8ec6e53",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        },
+        "generated": {
+          "file": "opendwm_generated.png",
+          "crop_box": [
+            1178,
+            35,
+            1457,
+            185
+          ],
+          "width": 279,
+          "height": 150,
+          "sha256": "f7356537e6f0accdbca7ca92c9b4f3836409823e6f25fc7978992151ec5a668d",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        },
+        "novel": {
+          "file": "opendwm_novel.png",
+          "crop_box": [
+            1178,
+            188,
+            1457,
+            341
+          ],
+          "width": 279,
+          "height": 153,
+          "sha256": "4ae57b327140a0d4efa920defcff7e1b5d63f3adc61ccfe7d475a1c83ce30e61",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        },
+        "depth": {
+          "file": "opendwm_depth.png",
+          "crop_box": [
+            1178,
+            342,
+            1457,
+            492
+          ],
+          "width": 279,
+          "height": 150,
+          "sha256": "a0ad1670dccbfed706ace0a9bf241b854091c15c27fd5816d6f723792c830ed9",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        }
+      }
+    },
+    "dist4d": {
+      "model": "DiST-4D",
+      "column_index": 5,
+      "files": {
+        "column": {
+          "file": "dist4d.png",
+          "crop_box": [
+            1473,
+            0,
+            1752,
+            494
+          ],
+          "width": 279,
+          "height": 494,
+          "sha256": "75b6d0365330ced7684ec763e49ccf3decfabe85f0c37b92b442c60db8d8c515",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        },
+        "generated": {
+          "file": "dist4d_generated.png",
+          "crop_box": [
+            1473,
+            35,
+            1752,
+            185
+          ],
+          "width": 279,
+          "height": 150,
+          "sha256": "97d18dc6660fc1d33dbc93940c1d8a0149a02a3ebee98087637bf3df3ebe5acd",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        },
+        "novel": {
+          "file": "dist4d_novel.png",
+          "crop_box": [
+            1473,
+            188,
+            1752,
+            341
+          ],
+          "width": 279,
+          "height": 153,
+          "sha256": "9ae6414ee1bd774d06ffcc3a89e17583a34fa405ef2268c9e03580c133f79d5b",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        },
+        "depth": {
+          "file": "dist4d_depth.png",
+          "crop_box": [
+            1473,
+            342,
+            1752,
+            492
+          ],
+          "width": 279,
+          "height": 150,
+          "sha256": "db8588fd9de23fd70269e7e4e1212e3642a6b64d7b7e944482574f7a7b2d80f7",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        }
+      }
+    },
+    "xscene": {
+      "model": "X-Scene",
+      "column_index": 6,
+      "files": {
+        "column": {
+          "file": "xscene.png",
+          "crop_box": [
+            1767,
+            0,
+            2046,
+            494
+          ],
+          "width": 279,
+          "height": 494,
+          "sha256": "3382a0a78a376ffb45efaeb99a1a8d3a70ce4e0ce747a2c3d65a49e585b8cc5a",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        },
+        "generated": {
+          "file": "xscene_generated.png",
+          "crop_box": [
+            1767,
+            35,
+            2046,
+            185
+          ],
+          "width": 279,
+          "height": 150,
+          "sha256": "bd3f3f4c76f87025298a51bb36dd70de1736656bc9ceb9c1d9a43bd07e10e897",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        },
+        "novel": {
+          "file": "xscene_novel.png",
+          "crop_box": [
+            1767,
+            188,
+            2046,
+            341
+          ],
+          "width": 279,
+          "height": 153,
+          "sha256": "c27b8cc235727e6e185bedeb3c8f1f299b07af49e82781bd7cb130644162ccac",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        },
+        "depth": {
+          "file": "xscene_depth.png",
+          "crop_box": [
+            1767,
+            342,
+            2046,
+            492
+          ],
+          "width": 279,
+          "height": 150,
+          "sha256": "9c647e012163def5b9f13578a293c9a085adab1df41491d2326b6a501f19dfff",
+          "source_url": "https://arxiv.org/html/2512.10958v1/vis_recon.png",
+          "source_figure": "Figure 5",
+          "derived_asset": true,
+          "asset_type": "official_published_figure_crop"
+        }
+      }
+    }
+  }
+}

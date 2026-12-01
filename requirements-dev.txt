@@ -1,0 +1,4 @@
+-r requirements.txt
+# Tests use the Python standard-library unittest runner.
+# Pillow is also a Streamlit dependency, pinned here for image integrity checks.
+Pillow==12.3.0

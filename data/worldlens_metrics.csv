@@ -1,0 +1,7 @@
+model,venue,subject_fidelity,subject_coherence,temporal_consistency,semantic_consistency,geometric_discrepancy,novel_view_quality
+OpenDWM,CVPR 2025,36.3,83.13,79.63,84.08,0.088,39.54
+DiST-4D,ICCV 2025,30.32,79.36,77.76,84.32,0.08,43.09
+DriveDreamer-2,AAAI 2025,27.38,78.97,79.51,85.91,0.073,36.1
+MagicDrive,ICLR 2024,28.49,75.95,74.44,80.63,0.115,39.82
+DreamForge,arXiv 2024,31.99,75.12,79.82,84.99,0.105,41.23
+X-Scene,NeurIPS 2025,27.17,77.22,79.41,83.80,0.096,38.04

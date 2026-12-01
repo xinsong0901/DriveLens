@@ -1,0 +1,50 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+# Credentials and private machine configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.aws/
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Runtime data and operator-only approval records
+/data/subscribers.json
+/data/subscribers.json.lock
+/data/operator_approvals/
+/data/evaluation_inputs/
+/data/evaluation_artifacts/
+*.lock
+# Excluded media and separate portfolio
+/assets/comparisons/
+/assets/branding/
+*.gif
+/portfolio/
+# Local archives, backups, and deployment artifacts
+*.tar.gz
+*.bundle
+*.patch
+*.zip
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+logs/
+tmp/
+temp/
+# Local validation outputs
+/validation/

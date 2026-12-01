@@ -1,0 +1,104 @@
+[
+  {
+    "id": "opendwm",
+    "name": "OpenDWM",
+    "year": 2025,
+    "description": "Open-source driving world-model toolkit focused on controllable multi-view generation, evaluation, and reproducible research.",
+    "focus": [
+      "Controllable multi-view generation",
+      "Reproducible research"
+    ],
+    "status": "ready",
+    "benchmark": "WorldLens",
+    "paper_url": null,
+    "repository_url": null,
+    "why_included": "Open-source / reproducibility representative",
+    "venue": "CVPR 2025"
+  },
+  {
+    "id": "dist4d",
+    "name": "DiST-4D",
+    "year": 2025,
+    "description": "4D driving scene generation focused on temporal prediction, metric-depth geometry, and novel-view synthesis.",
+    "focus": [
+      "Temporal prediction",
+      "Metric-depth geometry",
+      "Novel-view synthesis"
+    ],
+    "status": "ready",
+    "benchmark": "WorldLens",
+    "paper_url": null,
+    "repository_url": null,
+    "why_included": "Geometry / novel-view representative",
+    "venue": "ICCV 2025"
+  },
+  {
+    "id": "drivedreamer2",
+    "name": "DriveDreamer-2",
+    "year": 2025,
+    "description": "LLM-guided driving world model for customized and rare scenario generation using natural-language descriptions.",
+    "focus": [
+      "Natural-language control",
+      "Customized scenarios",
+      "Rare scenario generation"
+    ],
+    "status": "ready",
+    "benchmark": "WorldLens",
+    "paper_url": null,
+    "repository_url": null,
+    "why_included": "Controllable / customized generation representative",
+    "venue": "AAAI 2025"
+  },
+  {
+    "id": "magicdrive",
+    "name": "MagicDrive",
+    "year": 2024,
+    "description": "A controllable street-view generation model using 3D geometry and scene-layout conditions for multi-view driving scene synthesis.",
+    "focus": [
+      "Multi-view Generation",
+      "3D Geometry Control",
+      "Controllable Generation"
+    ],
+    "status": "ready",
+    "benchmark": "WorldLens",
+    "paper_url": "https://arxiv.org/abs/2310.02601",
+    "repository_url": "https://github.com/cure-lab/MagicDrive",
+    "venue": "ICLR 2024",
+    "benchmark_source_url": "https://huggingface.co/spaces/worldbench/WorldLens/blob/9d1372a78c53d5ea6926ef2d81527a3555baa8fc/worldlens-results/magicdrive.json"
+  },
+  {
+    "id": "dreamforge",
+    "name": "DreamForge",
+    "year": 2024,
+    "description": "A motion-aware autoregressive video generation model designed for temporally consistent multi-view driving scene generation.",
+    "focus": [
+      "Multi-view Generation",
+      "Temporal Generation",
+      "Motion-aware Generation"
+    ],
+    "status": "ready",
+    "benchmark": "WorldLens",
+    "paper_url": "https://arxiv.org/abs/2409.04003",
+    "repository_url": "https://github.com/PJLab-ADG/DriveArena",
+    "venue": "arXiv 2024",
+    "benchmark_source_url": "https://huggingface.co/spaces/worldbench/WorldLens/blob/9d1372a78c53d5ea6926ef2d81527a3555baa8fc/worldlens-results/dreamforge.json"
+  },
+  {
+    "id": "xscene",
+    "name": "X-Scene",
+    "year": 2025,
+    "description": "A large-scale driving scene generation framework focused on geometric fidelity, multi-view consistency, and flexible scene controllability.",
+    "focus": [
+      "Large-scale Scene Generation",
+      "Geometry",
+      "Multi-view Generation",
+      "Controllable Generation"
+    ],
+    "status": "ready",
+    "benchmark": "WorldLens",
+    "paper_url": "https://arxiv.org/abs/2506.13558",
+    "repository_url": "https://github.com/yuyang-cloud/X-Scene",
+    "venue": "NeurIPS 2025",
+    "benchmark_source_url": "https://huggingface.co/spaces/worldbench/WorldLens/blob/9d1372a78c53d5ea6926ef2d81527a3555baa8fc/worldlens-results/xscene.json"
+  }
+]

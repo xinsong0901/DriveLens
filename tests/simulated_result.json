@@ -1,0 +1,7 @@
+{
+  "fixture_label": "TEST / SIMULATED RESULT — NOT REAL WORLDLENS DATA",
+  "model_id": "workflow-fixture",
+  "evaluation_profile": "worldlens-platform-six-v1",
+  "metrics": {"subject_fidelity": 1, "subject_coherence": 2, "temporal_consistency": 3, "semantic_consistency": 4, "geometric_discrepancy": 5, "novel_view_quality": 6},
+  "provenance": {"dataset": "fixture dataset", "evaluation_split": "test", "model_version": "fixture-v1", "evaluation_method": "simulated test method", "generation_run": "fixture-run", "output_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}
+}

@@ -1,0 +1,6 @@
+{
+  "fixture_label": "TEST / SIMULATED RESULT — NOT REAL WORLDLENS DATA",
+  "model_id": "workflow-fixture",
+  "generated_output": "dummy-output.txt",
+  "output_sha256": "337e1e8c6fa3ddf5e11954756275c8a65d420b8c0f287958a8c3d6256f04590f"
+}

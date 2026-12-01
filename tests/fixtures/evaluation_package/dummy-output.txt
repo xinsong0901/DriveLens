@@ -1,0 +1,2 @@
+TEST / SIMULATED RESULT — NOT REAL WORLDLENS DATA
+Dummy generated-output placeholder for validator tests only.

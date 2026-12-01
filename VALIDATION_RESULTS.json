@@ -1,0 +1,43 @@
+{
+  "syntax": "All release Python files parsed successfully",
+  "pip_check": {
+    "exit_code": 0,
+    "output": "No broken requirements found."
+  },
+  "streamlit": "1.64.0",
+  "pandas": "3.0.5",
+  "plotly": "7.1.0",
+  "Pillow": "12.3.0",
+  "page_smoke_tests": [
+    "pages/overview.py",
+    "pages/compare_models.py",
+    "pages/model_library.py",
+    "pages/add_model.py",
+    "pages/methodology.py",
+    "pages/about.py",
+    "pages/subscribe.py"
+  ],
+  "server": "Loopback health endpoint and root returned HTTP 200; server stopped after validation",
+  "security": {
+    "reviewed_files": 86,
+    "secret_pattern_matches": 0,
+    "excluded_file_matches": 0
+  },
+  "original_integrity": {
+    "tracked_file_changes": [],
+    "head_unchanged": true,
+    "refs_unchanged": true,
+    "index_unchanged": true,
+    "portfolio_changes_during_validation": [],
+    "new_portfolio_files_during_validation": []
+  },
+  "tests": {
+    "discovered": 48,
+    "passed": 47,
+    "skipped": 1,
+    "failed": 0,
+    "errors": 0,
+    "skip_reason": "Legacy GIF assets excluded"
+  },
+  "environment": "Offline-populated isolated venv; validation-only Windows temporary-directory ACL workaround; clean index installation not demonstrated"
+}
